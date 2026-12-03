@@ -1,0 +1,73 @@
+<DOCTYPE! html>
+
+<head><title>Final Project page 2</title>
+    <link rel="stylesheet" href="final_project.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+
+<body>
+
+<h2>Upcoming Events</h2><br>
+
+<!--Event Table-->
+<table border="20" cellpadding="5">
+
+<tr>
+    <th>Event</th>
+    <th>Date</th>
+    <th>Location</th>
+    
+</tr>
+
+<tr>
+    <td>Terry Fox Run</td>
+    <td>Sept 20</td>
+    <td>Memorial Park</td>
+</tr>
+
+<tr>
+    <td>Halloween Marathon</td>
+    <td>Oct 31</td>
+    <td>Centennial Trail</td>
+</tr>
+
+<tr>
+    <td>Big Walk</td>
+    <td>Apr 1</td>
+    <td>Track Arena</td>
+</tr>
+</table>
+
+<p id="p2">To recieve updates about upcoming events sign up for the news letter.</p>
+
+<form>
+<label for="news"> Email: </label>
+    <input type="email" name="email" id="news">
+    <button type="submit" id="small">Sign Up</button>
+</form>
+
+<br>
+<br>
+
+<h2>Donataions</h2>
+
+<p id="p2">If you would like to donate please enter your email and any amount you would like to give.<br>Prices are calculated in CAD</p>
+
+<!--Donation Form-->
+<form>
+<label for="emaillink"> Email: </label>
+    <input type="email" name="email" id="emaillink"><br>
+<label for="dono">Donation:</label>
+    <input type="number" min="0" name="donaton" id="dono"><br>   
+
+<button type="button" onclick="showtext()">Donate</button>
+<button type="reset">Clear</button>
+</form>
+<p id="thank"></p>
+
+<a href="https://terryfox.org/">
+    <img src="tff-logo.png">
+</a>
+
+<script src="logic_final.js"></script>
+</body>

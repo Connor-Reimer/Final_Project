@@ -1,0 +1,35 @@
+
+body{font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; background-color: rgb(19, 41, 61);}
+
+h1{border-radius: 10px; font-size:4vw; text-align: center; background-color: bisque; width: 20vw; margin: 0 auto; padding: 3;}
+h2{font-size:2vw; text-align: center; color: aliceblue; width: 50vw; margin: 0 auto;}
+
+
+p{font-size:2vw; text-align:left; color: aliceblue; padding: 10px; margin: 5px; padding: 25px;}
+#p2{text-align: center; font-size: 2vw;}
+
+figure{text-align: center; color: aliceblue; }
+figcaption{font-size: 1.5vw;}
+
+img{border-radius:10px ; max-width: 100%; height: auto;}
+
+a{display: block; text-align: center; font-size: 3vw; color: rgb(152, 160, 220);}
+
+table{font-size:2vw; color: aliceblue; margin: 0 auto; border-radius: 10px;}
+
+
+form{text-align: center; color: aliceblue; font-size: 1.5vw; margin: 10;}
+
+button{ font-size: 1vw;}
+#small{font-size: 1vw;}
+
+@media(max-width:600px){body{background-color: rgb(19, 41, 61);}
+    h1{font-size: 8vw; width: 40vw;}
+    p{font-size: 4vw;}
+    figcaption{font-size: 2.5vw;}
+    a{font-size: 6vw;}
+    table{font-size: 6vw;}
+    form{font-size: 6vw;}
+    button{padding: 1vw; font-size: 3vw;}
+    #small{font-size: 1vw; font-size: 3vw;}
+}
